@@ -241,6 +241,9 @@ export function HeroSlider() {
 
           <div className="absolute inset-0 mx-auto flex max-w-7xl flex-col justify-end px-5 pb-28 md:px-8 md:pb-28">
             <div className="max-w-2xl">
+              <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-accent md:text-sm">
+                Supplier lists for Vinted &amp; Depop resellers · from €7
+              </p>
               <h1 className="text-balance font-heading text-[1.75rem] font-bold leading-[1.05] tracking-tight text-foreground text-glow sm:text-4xl md:text-7xl md:leading-[0.95]">
                 <TypewriterText
                   key={slide.id}

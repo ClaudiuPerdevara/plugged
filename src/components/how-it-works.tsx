@@ -104,7 +104,7 @@ export function HowItWorks() {
           <div className="flex items-center gap-4 text-xs text-muted-foreground">
             <span className="flex items-center gap-1.5">
               <span className="size-1.5 rounded-full bg-accent" />
-              <span><strong className="text-foreground">60+</strong> vetted suppliers</span>
+              <span><strong className="text-foreground">100+</strong> supplier links checked</span>
             </span>
             <span className="flex items-center gap-1.5">
               <span className="size-1.5 rounded-full bg-accent" />
@@ -112,7 +112,7 @@ export function HowItWorks() {
             </span>
             <span className="flex items-center gap-1.5">
               <span className="size-1.5 rounded-full bg-accent" />
-              <span><strong className="text-foreground">400+</strong> resellers</span>
+              <span>Links <strong className="text-foreground">re-checked</strong> every 2 weeks</span>
             </span>
           </div>
         </div>

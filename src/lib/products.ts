@@ -450,19 +450,18 @@ export const PRODUCTS: Product[] = [
     "sportswear",
     "Sportswear",
     "Vintage Sportswear — Trackpants, Sweaters & T-Shirts",
-    "The easiest Vinted flips on the market — 18 Nike & Adidas vintage packages across 3 categories. Source today, sell this week.",
-    "One of the easiest, most profitable niches to flip on Vinted & Depop — baggy retro Nike trackpants, classic center-swoosh sport tees and heavy-weight vintage hoodies & sweaters (Nike & Adidas). 18 real wholesale packages across 3 categories with grade breakdowns, EU/UK/US shipping & customs notes, supplier contacts, direct Shopify + Fleek links and a photo-search China sourcing fallback.",
+    "The easiest Vinted flips on the market — 13 Nike & Adidas vintage packages across 3 categories. Source today, sell this week.",
+    "One of the easiest, most profitable niches to flip on Vinted & Depop — baggy retro Nike trackpants, classic center-swoosh sport tees and heavy-weight vintage hoodies & sweaters (Nike & Adidas). 13 wholesale packages across 3 categories with grade breakdowns, shipping & customs notes, supplier contacts and direct Shopify + Fleek links.",
     [
       "13 packages — trackpants, tees & sweaters",
       "Nike & Adidas only — fastest Vinted sellers",
-      "China photo-search fallback for rare finds",
+      "Rated suppliers only, links re-checked regularly",
     ],
     [
-      "18 vetted Nike & Adidas sportswear packages",
+      "13 vetted Nike & Adidas sportswear packages",
       "3 categories: trackpants, sport tees, sweaters & hoodies",
       "Direct Shopify, Fleek & wholesale links",
       "Grade & EU/UK/US shipping/customs notes per source",
-      "Alternative photo-search platforms (China sourcing)",
       "Supplier contact directory",
       "Lifetime updates",
     ],
@@ -584,7 +583,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "What if a supplier link is dead or won't open?",
-    a: "It happens — suppliers rotate stock and listings expire. Every link opens in a new tab, so first just refresh and retry it once. If it's still down, use the image-search fallback included with each bundle: drop the product photo into the listed platform's search to find a live equivalent in seconds. Stuck on a specific link? Message us via Support with the bundle name and we'll send a working replacement, usually within 24 hours.",
+    a: "It happens — suppliers rotate stock and listings expire. Every link opens in a new tab, so first just refresh and retry it once. If it's still down, message us via Support with the bundle name and the link, and we'll send a working replacement, usually within 24 hours.",
   },
   {
     q: "Are the supplier links safe to click?",
