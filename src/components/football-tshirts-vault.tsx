@@ -45,7 +45,7 @@ export function FootballTshirtsVault() {
       <Section
         icon={Package}
         title="Wholesale Packages"
-        description="10 packages from 7 suppliers — direct product links, prices, per-piece costs and grade breakdowns. Data updated 28 Jun 2026."
+        description="8 packages from 5 suppliers — direct product links, prices, per-piece costs and grade breakdowns. Links re-verified 14 Dec 2026."
       >
         <div className="overflow-x-auto">
           <table className="vault-table w-full min-w-[980px] border-collapse text-left text-sm">

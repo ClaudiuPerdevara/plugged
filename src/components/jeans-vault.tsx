@@ -42,7 +42,7 @@ export function JeansVault() {
       <Section
         icon={Package}
         title="Wholesale Packages"
-        description="12 packages from 10 suppliers — vintage Levi's/Lee/Wrangler & Y2K hip-hop baggy denim with direct links, per-piece pricing and grades. Updated 29 Jun 2026."
+        description="10 packages from 6 suppliers — vintage Levi's/Lee/Wrangler & Y2K hip-hop baggy denim with direct links, per-piece pricing and grades. Links re-verified 14 Dec 2026."
       >
         <div className="overflow-x-auto">
           <table className="vault-table w-full min-w-[980px] border-collapse text-left text-sm">

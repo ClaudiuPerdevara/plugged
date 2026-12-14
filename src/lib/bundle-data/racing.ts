@@ -17,20 +17,19 @@ export type RacingPackage = {
 }
 
 export const RACING_PACKAGES: RacingPackage[] = [
-  { id: 1, name: "Complete Racing Jackets Collection", supplier: "Fleek", sellType: "Bale / Package", grade: "Mix", shipping: "Included in price · 20–27 days", link: "https://www.joinfleek.com/collections/racing-jackets" },
-  { id: 2, name: "NASCAR Racing Jackets", supplier: "Fleek", sellType: "Package", grade: "Grade A/B", shipping: "Included in price · 20–27 days", link: "https://www.joinfleek.com/products/nascar-racing-jackets" },
-  { id: 3, name: "NASCAR Racing Rework Vintage", supplier: "SP Vintage", sellType: "Package", grade: "Rework Premium", shipping: "Ships from ES · no EU customs", link: "https://spvintagewholesale.com/en/products/products-nascar-racing-rework-vintage" },
-  { id: 4, name: "5x Ferrari NASCAR Rework Jackets", supplier: "SP Vintage", sellType: "Package (5 pcs)", grade: "Rework Premium", shipping: "Ships from ES · no EU customs", link: "https://spvintagewholesale.com/en/products/5x-ferrari-nascar-racing-rework-jackets" },
-  { id: 5, name: "5x Marlboro NASCAR Jackets", supplier: "SP Vintage", sellType: "Package (5 pcs)", grade: "Rework Premium", shipping: "Ships from ES · no EU customs", link: "https://spvintagewholesale.com/en/products/5x-marlboro-nascar-racing-jackets" },
-  { id: 6, name: "NASCAR Jackets", supplier: "Best Vintage", sellType: "Package", grade: "Grade A/B", shipping: "Ships from NL · no EU customs", link: "https://bestvintagewholesale.com/products/nascarjackets" },
-  { id: 7, name: "Racing T-Shirts", supplier: "Best Vintage", sellType: "Package", grade: "Mix Vintage", shipping: "Ships from NL · no EU customs", link: "https://bestvintagewholesale.com/products/racingtshirts" },
-  { id: 8, name: "NASCAR, Racing & Harley Sweats", supplier: "Thrift Vintage", sellType: "Bale / Package", grade: "Mix Vintage", shipping: "Ships from USA · free over $200 (EU customs apply)", link: "https://thriftvintagefashion.com/products/w1-nascar-racing-harley-sweatshirts" },
+  { id: 1, name: "Complete Racing Jackets Collection (live listings)", supplier: "Fleek", sellType: "Bale / Package", grade: "Mix", shipping: "Included in price · 20–27 days", link: "https://www.joinfleek.com/collections/racing-jackets" },
+  { id: 2, name: "10x Racing Fleece Jackets", supplier: "Fleek · Vintage Texas (4.7★ · 198 reviews)", sellType: "Package (10 pcs) · €19.79 / pc", grade: "Grade A/B", shipping: "Included in price · 20–27 days", link: "https://www.joinfleek.com/products/9697841316078" },
+  { id: 3, name: "12x Upcycled Racing-Inspired Denim Jackets", supplier: "Fleek · Vintage Storm Reworks (4.6★ · 33 reviews)", sellType: "Package (12 pcs) · €18.80 / pc", grade: "Rework", shipping: "Included in price · 20–27 days", link: "https://www.joinfleek.com/products/9626229899502" },
+  { id: 4, name: "10x Harley-Davidson Racing Jackets (Chase Authentics)", supplier: "Fleek · MNG Vintage (5.0★ · 18 reviews)", sellType: "Package (10 pcs) · €35.03 / pc", grade: "Mix", shipping: "Included in price · 20–27 days", link: "https://www.joinfleek.com/products/9668456612078" },
+  { id: 5, name: "All racing lots from Vintage Texas (new drops)", supplier: "Fleek · Vintage Texas (4.7★ · 198 reviews)", sellType: "Seller page + reviews", grade: "A/B", shipping: "Included in price · 20–27 days", link: "https://www.joinfleek.com/vendor/vintage-texas" },
+  { id: 6, name: "All racing-inspired reworks from Vintage Storm", supplier: "Fleek · Vintage Storm Reworks (4.6★ · 33 reviews)", sellType: "Seller page + reviews", grade: "Rework", shipping: "Included in price · 20–27 days", link: "https://www.joinfleek.com/vendor/vintage-storm-reworks" },
+  { id: 7, name: "NASCAR Tees (bundle by the piece)", supplier: "Vintage Wholesale Europe (4.4★ · 467 Trustpilot)", sellType: "Bundle", grade: "Mix Vintage", shipping: "Europe-based supplier · shipping calculated at checkout", link: "https://vintagewholesaleeurope.com/products/nascar-tees" },
 ]
 
 export const RACING_TIPS: string[] = [
-  "“Rework” jackets (SP Vintage): the Ferrari & Marlboro lots are reworked — vintage jackets with huge embroidered patches added front & back. The most visually striking pieces and they blow up on TikTok.",
+  "“Rework” jackets (Vintage Storm Reworks): upcycled racing-inspired jackets with patches added. Describe them honestly as reworked (not original race-worn) when you list them — buyers pay double when the jacket looks cool worn, and honest listings avoid returns.",
+  "Fleek lots are one-offs and sell fast. If a lot link shows sold, open the seller page or the racing-jackets collection — the same sellers re-list similar jackets regularly.",
   "Value perception: NASCAR / racing jackets grab attention instantly. Shoot your Vinted/Depop photos on a model, in an urban setting — buyers pay double when the jacket looks cool worn.",
-  "US shipping (Thrift Vintage): great for sweats & hoodies, but remember to factor the heavy EU customs duties when the parcel lands in Europe.",
 ]
 
 export type SupplierContact = {
@@ -41,9 +40,7 @@ export type SupplierContact = {
 
 export const RACING_CONTACTS: SupplierContact[] = [
   { supplier: "JoinFleek (Fleek)", platform: "International marketplace", contact: "Direct chat with sellers via the Fleek messaging system" },
-  { supplier: "SP Vintage Wholesale", platform: "Own website (Spain)", contact: "spvintagewholesale.com/en/pages/contact" },
-  { supplier: "Best Vintage Wholesale", platform: "Own website (Netherlands)", contact: "bestvintagewholesale.com/pages/contact" },
-  { supplier: "Thrift Vintage Fashion", platform: "Own website (USA)", contact: "thriftvintagefashion.com/pages/contact-us" },
+  { supplier: "Vintage Wholesale Europe", platform: "Own website", contact: "vintagewholesaleeurope.com" },
 ]
 
 export const RACING_SUPPLIERS: Supplier[] = RACING_PACKAGES.map((pkg) => ({

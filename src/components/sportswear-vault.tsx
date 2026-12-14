@@ -1,10 +1,9 @@
 "use client"
 
-import { ExternalLink, ImageIcon, Package, Phone } from "lucide-react"
+import { ExternalLink, Package, Phone } from "lucide-react"
 import {
   SPORTSWEAR_CATEGORIES,
   SPORTSWEAR_CONTACTS,
-  SPORTSWEAR_IMAGE_SEARCH,
 } from "@/lib/bundle-data/sportswear"
 
 function Section({
@@ -104,38 +103,6 @@ export function SportswearVault() {
         </Section>
       ))}
 
-      <Section
-        icon={ImageIcon}
-        title="Alternative Platforms — Image Search (China)"
-        description="Upload a photo of any Nike/Adidas piece to find visually similar products from Chinese suppliers via shopping agents."
-      >
-        <div className="grid gap-3 md:grid-cols-3">
-          {SPORTSWEAR_IMAGE_SEARCH.map((platform) => (
-            <a
-              key={platform.name}
-              href={platform.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group rounded-xl border border-border bg-card/50 p-4 transition-colors hover:border-accent/40 hover:bg-accent/5"
-            >
-              <div className="flex items-center justify-between gap-2">
-                <span className="font-heading text-sm font-bold text-foreground">
-                  {platform.name}
-                </span>
-                <ExternalLink className="size-3.5 text-muted-foreground transition-colors group-hover:text-accent" />
-              </div>
-              <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
-                {platform.note}
-              </p>
-            </a>
-          ))}
-        </div>
-        <p className="mt-4 rounded-lg border border-border/60 bg-secondary/30 px-4 py-3 text-xs leading-relaxed text-muted-foreground">
-          Screenshot the clothing item you want → upload it on Joyagoo /
-          KakoBuy → receive links from Chinese sellers → order through the agent
-          and they ship it to your door in Europe.
-        </p>
-      </Section>
 
       <Section
         icon={Phone}

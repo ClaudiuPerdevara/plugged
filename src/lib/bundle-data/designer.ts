@@ -2,13 +2,13 @@ import type { Supplier } from "@/lib/products"
 
 /**
  * Designer Accessories Bundle — Bags, Wallets & Hats.
- * Data collected Nov 2026 — verified live Fleek product IDs + EU B2B supplier.
+ * Re-verified 14 Dec 2026: only active Fleek lots from rated sellers + EU B2B supplier.
  *
  * ⚠️ Fleek customs note: Fleek vendors ship from Pakistan (non-EU).
  * Romanian customs duty may apply on arrival: ~12% import duty + 19% VAT on declared value.
  * Factor ~20–25% extra cost on top of Fleek purchase price.
  *
- * TicDistribution (ID 9): EU-registered → NO customs for Romania. MOQ €400.
+ * TicDistribution: EU-registered → NO customs for Romania. MOQ €400.
  */
 
 export type DesignerPackage = {
@@ -29,78 +29,8 @@ export type DesignerPackage = {
 }
 
 export const DESIGNER_PACKAGES: DesignerPackage[] = [
-  // ── BAGS — Coach ──────────────────────────────────────────────────────────
   {
     id: 1,
-    name: "Coach Branded Bags",
-    supplier: "Fleek (vendor: vintage bags vault)",
-    sellType: "Package (10 pcs)",
-    grade: "Grade ABC",
-    shipping: "Ships from PK via Fleek · EU customs may apply · 20–27 working days",
-    link: "https://www.joinfleek.com/products/9551081636078",
-    pricePerPc: "~€45/pc · lot total ~€452",
-    category: "Bags",
-    brands: "Coach",
-    email: "support@joinfleek.com",
-    notes: "Vendor: vintage bags vault — 4.5/5 stars, 20 verified reviews, 10 repeat buyers",
-  },
-  {
-    id: 2,
-    name: "Coach Women Handbags and Tote Bags",
-    supplier: "Fleek (vendor: vintage bags vault)",
-    sellType: "Package (12 pcs)",
-    grade: "Grade ABC",
-    shipping: "Ships from PK via Fleek · EU customs may apply · 20–27 working days",
-    link: "https://www.joinfleek.com/products/9618896519406",
-    pricePerPc: "~€36/pc · lot total ~€430",
-    category: "Bags",
-    brands: "Coach",
-    email: "support@joinfleek.com",
-  },
-  {
-    id: 3,
-    name: "Coach Small Handbags and Tote Handbags",
-    supplier: "Fleek (vendor: vintage bags vault)",
-    sellType: "Package (12 pcs)",
-    grade: "Grade ABC",
-    shipping: "Ships from PK via Fleek · EU customs may apply · 20–27 working days",
-    link: "https://www.joinfleek.com/products/9612183568622",
-    pricePerPc: "~€61/pc · lot total ~€736",
-    category: "Bags",
-    brands: "Coach",
-    email: "support@joinfleek.com",
-    notes: "Higher-end lot — small structured bags & totes",
-  },
-  {
-    id: 4,
-    name: "Coach Handbags",
-    supplier: "Fleek (vendor: vintage bags vault)",
-    sellType: "Package (11 pcs)",
-    grade: "Grade ABC",
-    shipping: "Ships from PK via Fleek · EU customs may apply · 20–27 working days",
-    link: "https://www.joinfleek.com/products/9618911690990",
-    pricePerPc: "~€42/pc · lot total ~€459",
-    category: "Bags",
-    brands: "Coach",
-    email: "support@joinfleek.com",
-  },
-  // ── BAGS — GUESS ──────────────────────────────────────────────────────────
-  {
-    id: 5,
-    name: "GUESS Small Handbags",
-    supplier: "Fleek (vendor: vintage bags vault)",
-    sellType: "Package (11 pcs)",
-    grade: "Grade ABC",
-    shipping: "Ships from PK via Fleek · EU customs may apply · 20–27 working days",
-    link: "https://www.joinfleek.com/products/9612028707054",
-    pricePerPc: "~€57/pc · lot total ~€624 (13% discount)",
-    category: "Bags",
-    brands: "Guess",
-    email: "support@joinfleek.com",
-  },
-  // ── BAGS — Longchamp ──────────────────────────────────────────────────────
-  {
-    id: 6,
     name: "Longchamp Branded Bags",
     supplier: "Fleek (vendor: vintage bags vault)",
     sellType: "Package (16 pcs)",
@@ -112,9 +42,8 @@ export const DESIGNER_PACKAGES: DesignerPackage[] = [
     brands: "Longchamp",
     email: "support@joinfleek.com",
   },
-  // ── BAGS — Dooney & Bourke ────────────────────────────────────────────────
   {
-    id: 7,
+    id: 2,
     name: "Dooney & Bourke Handbags and Totes",
     supplier: "Fleek (vendor: vintage bags vault)",
     sellType: "Package (13 pcs)",
@@ -128,7 +57,7 @@ export const DESIGNER_PACKAGES: DesignerPackage[] = [
     notes: "Grade AB — better quality than other lots",
   },
   {
-    id: 8,
+    id: 3,
     name: "Dooney & Bourke Leather Small Handbags",
     supplier: "Fleek (vendor: vintage bags vault)",
     sellType: "Package (12 pcs)",
@@ -140,9 +69,8 @@ export const DESIGNER_PACKAGES: DesignerPackage[] = [
     brands: "Dooney & Bourke",
     email: "support@joinfleek.com",
   },
-  // ── BAGS — EU B2B, Michael Kors ───────────────────────────────────────────
   {
-    id: 9,
+    id: 4,
     name: "Michael Kors Handbags Wholesale (EU B2B)",
     supplier: "TicDistribution",
     sellType: "MOQ €400 · B2B account required",
@@ -155,9 +83,8 @@ export const DESIGNER_PACKAGES: DesignerPackage[] = [
     email: "ticdistribution.com/contact/",
     notes: "EU-registered = zero customs for Romania. New with original packaging. Only EU B2B source found for MK.",
   },
-  // ── WALLETS ───────────────────────────────────────────────────────────────
   {
-    id: 10,
+    id: 5,
     name: "Coach Card Holder",
     supplier: "Fleek (vendor: Liquid)",
     sellType: "Package (20 pcs)",
@@ -171,48 +98,7 @@ export const DESIGNER_PACKAGES: DesignerPackage[] = [
     notes: "Best margin per piece — small, light, easy to ship on Vinted",
   },
   {
-    id: 11,
-    name: "Coach Tabby Wallet",
-    supplier: "Fleek (vendor: vintage bags vault)",
-    sellType: "Package (10 pcs)",
-    grade: "Grade NWT (New With Tags)",
-    shipping: "Ships from PK via Fleek · EU customs may apply · 20–27 working days",
-    link: "https://www.joinfleek.com/products/9593741607150",
-    pricePerPc: "~€47/pc · lot total ~€465",
-    category: "Wallets",
-    brands: "Coach",
-    email: "support@joinfleek.com",
-  },
-  {
-    id: 12,
-    name: "Coach Mila Wallet",
-    supplier: "Fleek (vendor: vintage bags vault)",
-    sellType: "Package (10 pcs)",
-    grade: "Grade NWT (New With Tags)",
-    shipping: "Ships from PK via Fleek · EU customs may apply · 20–27 working days",
-    link: "https://www.joinfleek.com/products/9593737543918",
-    pricePerPc: "~€44/pc · lot total ~€440",
-    category: "Wallets",
-    brands: "Coach",
-    email: "support@joinfleek.com",
-  },
-  // ── HATS & CAPS ───────────────────────────────────────────────────────────
-  {
-    id: 13,
-    name: "Nike Polo Ralph Lauren Branded Hats Mix",
-    supplier: "Fleek (vendor: SK FABRICS)",
-    sellType: "Package (16 pcs)",
-    grade: "Grade ABC",
-    shipping: "Ships from PK via Fleek · EU customs may apply · 20–27 working days",
-    link: "https://www.joinfleek.com/products/9604648337646",
-    pricePerPc: "~€9/pc · lot total ~€146",
-    category: "Hats & Caps",
-    brands: "Nike, Polo Ralph Lauren, Burberry, Barbour, Adidas, Champion",
-    email: "support@joinfleek.com",
-    notes: "Best entry-level lot — good brand variety for testing the market",
-  },
-  {
-    id: 14,
+    id: 6,
     name: "Adidas Knit Beanie Hats",
     supplier: "Fleek",
     sellType: "Package (17 pcs)",
@@ -225,38 +111,21 @@ export const DESIGNER_PACKAGES: DesignerPackage[] = [
     email: "support@joinfleek.com",
   },
   {
-    id: 15,
-    name: "Mixed Branded Beanies & Hats",
+    id: 7,
+    name: "Bags Collection (live listings)",
     supplier: "Fleek",
-    sellType: "Package (20 pcs)",
-    grade: "Grade ABC",
-    shipping: "Ships from PK via Fleek · EU customs may apply · 20–27 working days",
-    link: "https://www.joinfleek.com/products/9603766681838",
-    pricePerPc: "~€6/pc · lot total ~€125 (33% discount)",
-    category: "Mixed Accessories",
-    brands: "Nike, Adidas, Ralph Lauren, Tommy Hilfiger, Champion",
-    email: "support@joinfleek.com",
-    notes: "Best value mixed hat lot — cheapest way to test multiple brands at once",
-  },
-  {
-    id: 16,
-    name: "Upcycled Ralph Lauren Hats",
-    supplier: "Fleek",
-    sellType: "Package (10 pcs)",
-    grade: "Grade ABC",
-    shipping: "Ships from PK via Fleek · EU customs may apply · 20–27 working days",
-    link: "https://www.joinfleek.com/products/9615323660526",
-    pricePerPc: "~€8/pc · lot total ~€79 (8% discount)",
-    category: "Hats & Caps",
-    brands: "Ralph Lauren",
-    email: "support@joinfleek.com",
+    sellType: "Collection",
+    grade: "Mix",
+    shipping: "Ships via Fleek · EU customs may apply · 20–27 working days",
+    link: "https://www.joinfleek.com/collections/bags",
+    category: "Bags",
+    notes: "Lots are one-off. Many older Coach/Guess lots have sold out, so use the collection to find current ones and check each seller's rating.",
   },
 ]
 
 export const DESIGNER_TIPS: string[] = [
-  "⚠️ Fleek customs: vendors ship from Pakistan. For Romania: ~12% import duty + 19% VAT on declared value. Factor ~20–25% on top of purchase price. TicDistribution (EU) has zero customs — best for Michael Kors bags.",
-  "Coach wallets NWT/NWOT lots are the best margin in this bundle — buy at €12–€47/pc, resell €30–€80 on Vinted. Small, light, cheap to ship, easy to photograph.",
-  "Bags: vendor 'vintage bags vault' on Fleek has 4.5/5 stars with 20 verified reviews and 10 repeat buyers — the most reliable seller in this category.",
+  "⚠️ Fleek customs: vendors ship from outside the EU. For Romania: ~12% import duty + 19% VAT on declared value. Factor ~20–25% on top of purchase price. TicDistribution (EU) has zero customs — best for Michael Kors bags.",
+  "Bags: vendor 'Vintage Bags Vault' on Fleek has 4.4/5 stars from 29 reviews — the most reliable bag seller we found. Authenticity is never guaranteed on Fleek: check hardware, stitching and serial tags before listing.",
   "Avoid listing any bag as 'designer' or 'luxury' on Vinted unless you can confirm authenticity. Use 'vintage Coach bag' — Vinted's trust team flags suspicious listings.",
   "Hats resell best in autumn/winter. Nike & Adidas caps: €10–€20 on Vinted. Ralph Lauren caps: €20–€35. Buy at €6–€9/pc from Fleek lots — fastest flip in the accessories category.",
 ]

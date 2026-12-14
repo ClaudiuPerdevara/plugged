@@ -1,9 +1,8 @@
 "use client"
 
-import { ExternalLink, ImageIcon, Package, Phone } from "lucide-react"
+import { ExternalLink, Package, Phone } from "lucide-react"
 import {
   VINTAGE_WINDBREAKERS_CONTACTS,
-  VINTAGE_WINDBREAKERS_IMAGE_SEARCH,
   VINTAGE_WINDBREAKERS_PACKAGES,
 } from "@/lib/bundle-data/vintage-windbreakers"
 
@@ -46,7 +45,7 @@ export function VintageWindbreakersVault() {
       <Section
         icon={Package}
         title="Wholesale Packages"
-        description="11 packages from 8 suppliers — direct product links, MOQs and grade breakdowns."
+        description="8 packages from 6 suppliers — links re-verified 14 Dec 2026 — direct product links, MOQs and grade breakdowns."
       >
         <div className="overflow-x-auto">
           <table className="vault-table w-full min-w-[980px] border-collapse text-left text-sm">
@@ -114,38 +113,6 @@ export function VintageWindbreakersVault() {
         </div>
       </Section>
 
-      <Section
-        icon={ImageIcon}
-        title="Alternative Platforms — Image Search"
-        description="Upload a jacket photo to find visually similar products from Chinese suppliers via shopping agents."
-      >
-        <div className="grid gap-3 md:grid-cols-3">
-          {VINTAGE_WINDBREAKERS_IMAGE_SEARCH.map((platform) => (
-            <a
-              key={platform.name}
-              href={platform.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group rounded-xl border border-border bg-card/50 p-4 transition-colors hover:border-accent/40 hover:bg-accent/5"
-            >
-              <div className="flex items-center justify-between gap-2">
-                <span className="font-heading text-sm font-bold text-foreground">
-                  {platform.name}
-                </span>
-                <ExternalLink className="size-3.5 text-muted-foreground transition-colors group-hover:text-accent" />
-              </div>
-              <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
-                {platform.note}
-              </p>
-            </a>
-          ))}
-        </div>
-        <p className="mt-4 rounded-lg border border-border/60 bg-secondary/30 px-4 py-3 text-xs leading-relaxed text-muted-foreground">
-          Upload a picture of the desired vintage jacket → the platform searches
-          for visually similar products → you receive links from Chinese suppliers
-          → order through the agent (KakoBuy / Joyagoo / Superbuy).
-        </p>
-      </Section>
 
       <Section
         icon={Phone}

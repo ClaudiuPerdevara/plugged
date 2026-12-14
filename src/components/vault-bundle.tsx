@@ -232,23 +232,23 @@ export function VaultBundle({ product }: { product: Product }) {
           </h3>
           <p className="mt-1 text-sm text-muted-foreground">
             {product.id === "vintage-windbreakers"
-              ? "11 wholesale packages · 8 suppliers · image search tools"
+              ? "8 wholesale packages · 6 suppliers · re-verified Dec 2026"
               : product.id === "opium"
                 ? "2,400+ sources archive · 15 1:1 supplier links · image search"
                 : product.id === "y2k"
-                  ? "12 wholesale packages · 7 suppliers · image search tools"
+                  ? "11 wholesale packages · 6 suppliers · re-verified Dec 2026"
                   : product.id === "football-tshirts"
-                    ? "10 wholesale packages · 7 suppliers · per-piece pricing"
+                    ? "8 wholesale packages · 5 suppliers · per-piece pricing"
                     : product.id === "jeans"
-                      ? "12 wholesale packages · 10 suppliers · per-piece pricing"
+                      ? "10 wholesale packages · 6 suppliers · per-piece pricing"
                       : product.id === "old-money"
-                        ? "22 plugs · 4 categories · premium brands"
+                        ? "20 plugs · 3 categories · premium brands"
                         : product.id === "carhartt"
-                          ? "14 wholesale packages · 6 suppliers · Carhartt & Dickies"
+                          ? "15 wholesale packages · 5 suppliers · Carhartt & Dickies"
                           : product.id === "sportswear"
-                            ? "18 wholesale packages · 3 categories · Nike & Adidas"
+                            ? "13 wholesale packages · 3 categories · Nike & Adidas"
                             : product.id === "racing"
-                              ? "8 premium packages · NASCAR · Ferrari · F1"
+                              ? "7 premium packages · NASCAR · Ferrari · F1"
                               : `${product.suppliers.length} suppliers · ${agentSuppliers.length} agent · ${vintageSuppliers.length} vintage`}
           </p>
         </div>

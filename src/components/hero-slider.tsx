@@ -71,7 +71,7 @@ const HERO_TAGLINES: Record<string, string> = {
   opium: "2,400 dark-core sources. Every piece ever made. Yours forever.",
   y2k: "The wholesale rolodex every Y2K reseller needs but won't share.",
   "vintage-windbreakers": "90s colour-block lots · Grade A/B · Direct EU shipping.",
-  jeans: "Levi's, Karl Kani, Ecko — vintage denim wholesale, properly curated.",
+  jeans: "Levi's, Lee, Wrangler — vintage denim wholesale, properly curated.",
   sportswear: "Nike & Adidas retro lots. Easiest Vinted flips on the market.",
 }
 
