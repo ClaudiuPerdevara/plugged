@@ -43,12 +43,12 @@ export const CARHARTT_CATEGORIES: CarharttCategory[] = [
       },
       {
         id: 3,
-        name: "Dickies Jackets (10 pcs)",
+        name: "Carhartt Workwear Pants (10 pcs)",
         supplier: "Vintage Wholesale Europe (4.4★ · 467 Trustpilot)",
         sellType: "10x pack",
         grade: "Grade A/B",
         shipping: "Europe-based supplier · shipping calculated at checkout",
-        link: "https://vintagewholesaleeurope.com/products/10x-dickies-jackets",
+        link: "https://vintagewholesaleeurope.com/products/dickies-workwear-pants",
       },
       {
         id: 4,
@@ -216,7 +216,7 @@ export const CARHARTT_NOTES: CarharttNote[] = [
   {
     supplier: "Vintage Wholesale Europe (4.4★ · 467 Trustpilot)",
     region: "Europe",
-    bestFor: "Carhartt tees, workwear pants and Dickies jackets by the piece",
+    bestFor: "Carhartt tees, workwear pants by the piece",
     shipping: "Calculated at checkout",
     contact: "vintagewholesaleeurope.com",
   },

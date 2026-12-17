@@ -30,21 +30,9 @@ export type SneakersPackage = {
 }
 
 export const SNEAKERS_PACKAGES: SneakersPackage[] = [
-  // ── FLEEK — used/vintage lots (re-checked 14 Dec 2026) ───────────────────
+  // ── FLEEK — used/vintage lots (re-checked 17 Dec 2026) ───────────────────
   {
     id: 1,
-    name: "On Cloud Running Sneakers (exact photos)",
-    supplier: "Fleek (lot rating 4.6★)",
-    sellType: "Package · $33.91/pc",
-    grade: "Grade A/B/C",
-    shipping: "Shipping included · EU customs apply · 20–27 working days",
-    link: "https://www.joinfleek.com/products/9690433552622",
-    pricePerPc: "~$34/pc",
-    brands: "On Cloud",
-    notes: "Sizes 4–14 unisex; exact photos of the bundle. On/ASICS/Hoka-type running brands resell best.",
-  },
-  {
-    id: 2,
     name: "Sneakers Collection (live listings)",
     supplier: "Fleek",
     sellType: "Collection",
@@ -56,7 +44,7 @@ export const SNEAKERS_PACKAGES: SneakersPackage[] = [
   },
   // ── GOLDEN SNEAKERS — new/authentic, EU warehouse (Poland) ───────────────
   {
-    id: 3,
+    id: 2,
     name: "Nike Air Force 1 — B2B Wholesale",
     supplier: "Golden Sneakers",
     sellType: "Per pair · free shipping 10+ pairs · B2B account required",
@@ -71,7 +59,7 @@ export const SNEAKERS_PACKAGES: SneakersPackage[] = [
     notes: "B2B account registration required; VAT 0% for non-PL EU companies. Trustpilot 4.4★ but only 14 reviews — order a small first batch.",
   },
   {
-    id: 4,
+    id: 3,
     name: "Nike Dunk Low / Air Jordan 1 & Jordan 4 — B2B Wholesale",
     supplier: "Golden Sneakers",
     sellType: "Per pair · free shipping 10+ pairs · B2B account required",
@@ -86,7 +74,7 @@ export const SNEAKERS_PACKAGES: SneakersPackage[] = [
     notes: "WhatsApp group for special offers available on request",
   },
   {
-    id: 5,
+    id: 4,
     name: "Adidas Samba OG / Campus 00s — B2B Wholesale",
     supplier: "Golden Sneakers",
     sellType: "Per pair · free shipping 10+ pairs · B2B account required",
@@ -101,7 +89,7 @@ export const SNEAKERS_PACKAGES: SneakersPackage[] = [
   },
   // ── OVERSOLES — new/authentic, Romania warehouse ──────────────────────────
   {
-    id: 6,
+    id: 5,
     name: "New Balance 9060 — per colorway/SKU",
     supplier: "Oversoles",
     sellType: "Per pair · MOQ 6 pcs (first order) · 10 pcs (subsequent) · dropshipping available",
@@ -111,10 +99,10 @@ export const SNEAKERS_PACKAGES: SneakersPackage[] = [
     pricePerPc: "€67.98–€96.45/pc (colorway-dependent)",
     brands: "New Balance 9060",
     email: "contact@oversoles.com",
-    notes: "Romania warehouse — ideal for Romanian resellers. Catalog page live on 14 Dec 2026 (134 New Balance products, prices after sign-in). No independent reviews found, so order a small first batch. EU VAT number required.",
+    notes: "Romania warehouse — ideal for Romanian resellers. Catalog page live on 17 Dec 2026 (134 New Balance products, prices after sign-in). No independent reviews found, so order a small first batch. EU VAT number required.",
   },
   {
-    id: 7,
+    id: 6,
     name: "Nike / Air Jordan / Adidas / Puma — Full EU B2B Catalog",
     supplier: "Oversoles",
     sellType: "Per pair · MOQ 6 pcs (first order) · 10 pcs (subsequent) · dropshipping available",

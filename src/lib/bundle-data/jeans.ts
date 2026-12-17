@@ -19,7 +19,7 @@ export type SupplierNote = {
   contact?: string
 }
 
-/** 10 vintage & hip-hop baggy denim packages — links re-verified in stock 14 Dec 2026; supplier ratings from Trustpilot / Fleek. */
+/** 10 vintage & hip-hop baggy denim packages — links re-verified in stock 17 Dec 2026; supplier ratings from Trustpilot / Fleek. */
 export const JEANS_PACKAGES: JeansPackage[] = [
   { id: 1, name: "50x Lee & Levi's Jeans Bundle", supplier: "Fleek · HD Vintage (4.8★ · 47 reviews)", packagePrice: "~€340", perPiece: "€6.79 / pc", grade: "Mix", shipping: "Shipping included · 20–27 days", link: "https://www.joinfleek.com/products/9685745533166" },
   { id: 2, name: "10x Y2K Flared Jeans", supplier: "Fleek · 5th Era Thrift (4.9★ · 182 reviews)", packagePrice: "~€96", perPiece: "€9.61 / pc", grade: "Mix", shipping: "Shipping included · 20–27 days", link: "https://www.joinfleek.com/products/8973972898030" },

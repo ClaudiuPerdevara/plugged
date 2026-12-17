@@ -45,7 +45,7 @@ export function VintageWindbreakersVault() {
       <Section
         icon={Package}
         title="Wholesale Packages"
-        description="8 packages from 6 suppliers — links re-verified 14 Dec 2026 — direct product links, MOQs and grade breakdowns."
+        description="8 packages from 6 suppliers — links re-verified 17 Dec 2026 — direct product links, MOQs and grade breakdowns."
       >
         <div className="overflow-x-auto">
           <table className="vault-table w-full min-w-[980px] border-collapse text-left text-sm">

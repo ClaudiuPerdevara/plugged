@@ -2,7 +2,7 @@ import type { Supplier } from "@/lib/products"
 
 /**
  * Designer Accessories Bundle — Bags, Wallets & Hats.
- * Re-verified 14 Dec 2026: only active Fleek lots from rated sellers + EU B2B supplier.
+ * Re-verified 17 Dec 2026: only active Fleek lots from rated sellers + EU B2B supplier.
  *
  * ⚠️ Fleek customs note: Fleek vendors ship from Pakistan (non-EU).
  * Romanian customs duty may apply on arrival: ~12% import duty + 19% VAT on declared value.
@@ -58,19 +58,6 @@ export const DESIGNER_PACKAGES: DesignerPackage[] = [
   },
   {
     id: 3,
-    name: "Dooney & Bourke Leather Small Handbags",
-    supplier: "Fleek (vendor: vintage bags vault)",
-    sellType: "Package (12 pcs)",
-    grade: "Grade ABC",
-    shipping: "Ships from PK via Fleek · EU customs may apply · 20–27 working days",
-    link: "https://www.joinfleek.com/products/9608782676206",
-    pricePerPc: "~€41/pc · lot total ~€490 (12% discount)",
-    category: "Bags",
-    brands: "Dooney & Bourke",
-    email: "support@joinfleek.com",
-  },
-  {
-    id: 4,
     name: "Michael Kors Handbags Wholesale (EU B2B)",
     supplier: "TicDistribution",
     sellType: "MOQ €400 · B2B account required",
@@ -84,21 +71,7 @@ export const DESIGNER_PACKAGES: DesignerPackage[] = [
     notes: "EU-registered = zero customs for Romania. New with original packaging. Only EU B2B source found for MK.",
   },
   {
-    id: 5,
-    name: "Coach Card Holder",
-    supplier: "Fleek (vendor: Liquid)",
-    sellType: "Package (20 pcs)",
-    grade: "Grade NWOT (Never Worn Original Tags)",
-    shipping: "Ships from PK via Fleek · EU customs may apply · 20–27 working days",
-    link: "https://www.joinfleek.com/products/9593560858862",
-    pricePerPc: "~€12/pc · lot total ~€237",
-    category: "Wallets",
-    brands: "Coach",
-    email: "support@joinfleek.com",
-    notes: "Best margin per piece — small, light, easy to ship on Vinted",
-  },
-  {
-    id: 6,
+    id: 4,
     name: "Adidas Knit Beanie Hats",
     supplier: "Fleek",
     sellType: "Package (17 pcs)",
@@ -111,7 +84,7 @@ export const DESIGNER_PACKAGES: DesignerPackage[] = [
     email: "support@joinfleek.com",
   },
   {
-    id: 7,
+    id: 5,
     name: "Bags Collection (live listings)",
     supplier: "Fleek",
     sellType: "Collection",

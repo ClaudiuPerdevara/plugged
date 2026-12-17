@@ -16,7 +16,7 @@ export type OldMoneyCategory = {
   packages: OldMoneyPackage[]
 }
 
-/** Hand-picked premium-brand packages (Ralph Lauren, Lacoste, Burberry), grouped by category. Links re-verified in stock 14 Dec 2026. TP = Trustpilot rating. */
+/** Hand-picked premium-brand packages (Ralph Lauren, Lacoste, Burberry), grouped by category. Links re-verified in stock 17 Dec 2026. TP = Trustpilot rating. */
 export const OLD_MONEY_CATEGORIES: OldMoneyCategory[] = [
   {
     title: "Reseller Boxes",

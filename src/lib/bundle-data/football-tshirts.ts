@@ -19,7 +19,7 @@ export type SupplierNote = {
   contact?: string
 }
 
-/** 8 wholesale packages — links re-verified in stock on 14 Dec 2026; ratings from Trustpilot / Fleek. */
+/** 8 wholesale packages — links re-verified in stock on 17 Dec 2026; ratings from Trustpilot / Fleek. */
 export const FOOTBALL_TSHIRTS_PACKAGES: FootballTshirtPackage[] = [
   {
     id: 1,

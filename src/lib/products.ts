@@ -368,10 +368,10 @@ export const PRODUCTS: Product[] = [
     "sneakers-footwear",
     "Sneakers",
     "Sneakers & Footwear",
-    "7 sourcing options — Nike, Adidas, ASICS, Salomon. Grade A/B lots from EU-based suppliers. Instant access.",
-    "The definitive sneaker resale sourcing bundle — Nike Air Max, classic Adidas, ASICS Gel, Salomon & multi-brand lots from Fleek and EU wholesale platforms. 7 sourcing options with per-piece pricing, grade breakdowns and EU customs notes.",
+    "6 sourcing options — Nike, Adidas, ASICS, Salomon. Grade A/B lots from EU-based suppliers. Instant access.",
+    "The definitive sneaker resale sourcing bundle — Nike Air Max, classic Adidas, ASICS Gel, Salomon & multi-brand lots from Fleek and EU wholesale platforms. 6 sourcing options with per-piece pricing, grade breakdowns and EU customs notes.",
     [
-      "7 options — Fleek, Golden Sneakers, Oversoles",
+      "6 options — Fleek, Golden Sneakers, Oversoles",
       "EU-based suppliers — no customs surprise",
       "Per-piece pricing & grade breakdowns",
     ],

@@ -2,7 +2,7 @@ import type { Supplier } from "@/lib/products"
 
 /**
  * Ralph Lauren Mini Bundle — Polo Ralph Lauren cable knits, polos, shirts, chinos.
- * All links re-verified 14 Dec 2026. Ratings: Trustpilot (own sites) / Fleek seller ratings.
+ * All links re-verified 17 Dec 2026. Ratings: Trustpilot (own sites) / Fleek seller ratings.
  * Suppliers: Fleek (rated sellers), SP Vintage (Spain), Vintage Wholesale Europe, Vintage Suppliers 1989.
  */
 
@@ -46,7 +46,7 @@ export const RALPH_LAUREN_PACKAGES: RalphLaurenPackage[] = [
     category: "knitwear-cable",
     inStock: true,
     link: "https://www.joinfleek.com/products/9536253427950",
-    notes: "Exact bundle with photos (sizes S–XXL). Price shown in USD on Fleek. Re-checked in stock 14 Dec 2026.",
+    notes: "Exact bundle with photos (sizes S–XXL). Price shown in USD on Fleek. Re-checked in stock 17 Dec 2026.",
     shipping: "Shipping included in price. Ships from outside the EU: customs/VAT may apply on arrival (20–27 days).",
   },
   {
@@ -82,7 +82,7 @@ export const RALPH_LAUREN_PACKAGES: RalphLaurenPackage[] = [
     category: "polo-shirts",
     inStock: true,
     link: "https://www.joinfleek.com/products/9626211090670",
-    notes: "~€8.84/pc at last check, 20 pcs per lot. Re-checked in stock 14 Dec 2026.",
+    notes: "~€8.84/pc at last check, 20 pcs per lot. Re-checked in stock 17 Dec 2026.",
     shipping: "Shipping included in price. Ships from outside the EU: customs/VAT may apply on arrival (20–27 days).",
   },
   {
@@ -99,7 +99,7 @@ export const RALPH_LAUREN_PACKAGES: RalphLaurenPackage[] = [
     category: "shirts-oxford",
     inStock: true,
     link: "https://www.joinfleek.com/products/9632685752558",
-    notes: "~€12.37/pc at last check. Re-checked in stock 14 Dec 2026.",
+    notes: "~€12.37/pc at last check. Re-checked in stock 17 Dec 2026.",
     shipping: "Shipping included in price. Ships from outside the EU: customs/VAT may apply on arrival (20–27 days).",
   },
   {
@@ -116,7 +116,7 @@ export const RALPH_LAUREN_PACKAGES: RalphLaurenPackage[] = [
     category: "mixed-lot",
     inStock: true,
     link: "https://www.joinfleek.com/products/9712334930158",
-    notes: "Summer shorts lot — check lot page for piece count and price. Re-checked in stock 14 Dec 2026.",
+    notes: "Summer shorts lot — check lot page for piece count and price. Re-checked in stock 17 Dec 2026.",
     shipping: "Shipping included in price. Ships from outside the EU: customs/VAT may apply on arrival (20–27 days).",
   },
   {
@@ -152,7 +152,7 @@ export const RALPH_LAUREN_PACKAGES: RalphLaurenPackage[] = [
     category: "mixed-lot",
     inStock: true,
     link: "https://spvintagewholesale.com/en/products/ralph-lauren-reseller-box-15kg",
-    notes: "Spain (EU) so no customs for Romania. Mixed RL: shirts, knitwear, polos, jackets. In stock 14 Dec 2026. Check the page for current promos.",
+    notes: "Spain (EU) so no customs for Romania. Mixed RL: shirts, knitwear, polos, jackets. In stock 17 Dec 2026. Check the page for current promos.",
     shipping: "Ships from Spain (EU). 3–7 days within EU.",
   },
   {
@@ -188,7 +188,7 @@ export const RALPH_LAUREN_PACKAGES: RalphLaurenPackage[] = [
     category: "polo-shirts",
     inStock: true,
     link: "https://spvintagewholesale.com/en/products/polos-ralph-lauren",
-    notes: "Premium polo mix. In stock 14 Dec 2026.",
+    notes: "Premium polo mix. In stock 17 Dec 2026.",
     shipping: "Ships from Spain (EU). 3–7 days within EU.",
   },
   {
@@ -224,7 +224,7 @@ export const RALPH_LAUREN_PACKAGES: RalphLaurenPackage[] = [
     category: "mixed-lot",
     inStock: true,
     link: "https://vintagewholesaleeurope.com/products/lauren-ralph-lauren-mix",
-    notes: "Converted from RON (~5.45 per €) — confirm final price at checkout. In stock 14 Dec 2026.",
+    notes: "Converted from RON (~5.45 per €) — confirm final price at checkout. In stock 17 Dec 2026.",
     shipping: "Ships from Europe · shipping calculated at checkout.",
   },
   {
@@ -260,7 +260,7 @@ export const RALPH_LAUREN_PACKAGES: RalphLaurenPackage[] = [
     category: "shirts-oxford",
     inStock: true,
     link: "https://vintagewholesaleeurope.com/products/lauren-ralph-lauren-shirts",
-    notes: "In stock 14 Dec 2026.",
+    notes: "In stock 17 Dec 2026.",
     shipping: "Ships from Europe · shipping calculated at checkout.",
   },
   {
@@ -277,7 +277,7 @@ export const RALPH_LAUREN_PACKAGES: RalphLaurenPackage[] = [
     category: "chino-trousers",
     inStock: true,
     link: "https://vintagewholesaleeurope.com/products/oversized-ralph-lauren-chinos",
-    notes: "In stock 14 Dec 2026.",
+    notes: "In stock 17 Dec 2026.",
     shipping: "Ships from Europe · shipping calculated at checkout.",
   },
   {
@@ -294,7 +294,7 @@ export const RALPH_LAUREN_PACKAGES: RalphLaurenPackage[] = [
     category: "polo-shirts",
     inStock: true,
     link: "https://vintagesuppliers1989.com/products/30x-ralph-lauren-polo",
-    notes: "In stock 14 Dec 2026.",
+    notes: "In stock 17 Dec 2026.",
     shipping: "Ships from Europe · shipping calculated at checkout.",
   },
   {
@@ -311,7 +311,7 @@ export const RALPH_LAUREN_PACKAGES: RalphLaurenPackage[] = [
     category: "knitwear-cable",
     inStock: true,
     link: "https://vintagesuppliers1989.com/products/ralph-lauren-sweater",
-    notes: "In stock 14 Dec 2026. Check page for grade and per-piece price.",
+    notes: "In stock 17 Dec 2026. Check page for grade and per-piece price.",
     shipping: "Ships from Europe · shipping calculated at checkout.",
   },
   {
@@ -328,7 +328,7 @@ export const RALPH_LAUREN_PACKAGES: RalphLaurenPackage[] = [
     category: "knitwear-round-neck",
     inStock: true,
     link: "https://vintagesuppliers1989.com/products/10x-ralph-lauren-sweaters-shrunk-wool",
-    notes: "Shrunk wool = smaller sizes; list as 'XS/S' honestly. In stock 14 Dec 2026.",
+    notes: "Shrunk wool = smaller sizes; list as 'XS/S' honestly. In stock 17 Dec 2026.",
     shipping: "Ships from Europe · shipping calculated at checkout.",
   },
   {
@@ -345,7 +345,7 @@ export const RALPH_LAUREN_PACKAGES: RalphLaurenPackage[] = [
     category: "mixed-lot",
     inStock: true,
     link: "https://vintagesuppliers1989.com/products/30x-ralph-lauren-mix",
-    notes: "In stock 14 Dec 2026.",
+    notes: "In stock 17 Dec 2026.",
     shipping: "Ships from Europe · shipping calculated at checkout.",
   },
 ]

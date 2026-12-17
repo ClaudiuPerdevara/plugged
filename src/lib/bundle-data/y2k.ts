@@ -23,7 +23,7 @@ export type SupplierContact = {
   contact: string
 }
 
-/** 11 Y2K wholesale packages — links re-verified in stock on 14 Dec 2026; ratings from Trustpilot / Fleek. */
+/** 11 Y2K wholesale packages — links re-verified in stock on 17 Dec 2026; ratings from Trustpilot / Fleek. */
 export const Y2K_PACKAGES: Y2kPackage[] = [
   {
     id: 1,

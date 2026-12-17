@@ -45,7 +45,7 @@ export function Y2kVault() {
       <Section
         icon={Package}
         title="Wholesale Packages"
-        description="11 packages from 6 suppliers — direct product links, MOQs and grade breakdowns. Links re-verified 14 Dec 2026."
+        description="11 packages from 6 suppliers — direct product links, MOQs and grade breakdowns. Links re-verified 17 Dec 2026."
       >
         <div className="overflow-x-auto">
           <table className="vault-table w-full min-w-[980px] border-collapse text-left text-sm">
